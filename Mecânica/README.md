@@ -10,6 +10,13 @@ case 2.0 tampa.stl/: tampa do compartimento eletrônico.
 case 2.0-Corpo.stl/: estrutura principal do compartimento da PCB.
 PET Filament Maker Machine_part1.zip/: modelo de referência obtido na plataforma Creality Cloud, não desenvolvido pelo projeto.
 
+Softwares utilizados:
+
+SolidWorks;
+FreeCAD;
+
+Formato dos arquivos: STL.
+
 Referência externa:
 
 Modelo original disponível em:  
